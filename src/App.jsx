@@ -210,10 +210,10 @@ export default function App() {
   ];
 
   const skills = [
-    { name: "Design Criativo", level: 90 },
-    { name: "Inovação", level: 85 },
-    { name: "Comunicação", level: 88 },
-    { name: "Qualidade", level: 92 },
+    { name: "Design Criativo", level: 100 },
+    { name: "Inovação", level: 99 },
+    { name: "Comunicação", level: 100 },
+    { name: "Qualidade", level: 100 },
   ];
 
   return (
@@ -367,62 +367,6 @@ export default function App() {
               ))}
             </motion.div>
           </div>
-        </motion.div>
-      </section>
-
-      {/* Seção Portfólio */}
-      <section id="portfólio" className="py-32 px-6 bg-[#FAF9F6]">
-        <motion.div
-          initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={staggerContainer}
-          className="max-w-7xl mx-auto"
-        >
-          <motion.div variants={fadeInUp} className="text-center mb-20">
-            <span className="text-rose-400 font-bold uppercase tracking-widest text-sm mb-2 block">Meus Trabalhos</span>
-            <h2 className="text-5xl font-serif mb-6 text-stone-900">Portfólio</h2>
-            <p className="text-stone-500 max-w-2xl mx-auto text-lg">Conheça alguns dos meus melhores trabalhos e projetos que realizei com paixão.</p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            {portfolioItems.map((item, idx) => (
-              <motion.div
-                key={item.id}
-                variants={fadeInUp}
-                whileHover={{ y: -15, boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.15)" }}
-                className="group cursor-pointer"
-              >
-                <div className="relative rounded-[30px] overflow-hidden mb-6 h-64 bg-stone-200">
-                  <motion.img
-                    whileHover={{ scale: 1.1 }}
-                    transition={{ duration: 0.8 }}
-                    src={item.image}
-                    alt={item.title}
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-stone-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end justify-end p-6">
-                    <motion.button
-                      whileHover={{ scale: 1.1 }}
-                      className="bg-white/20 backdrop-blur-md text-white p-3 rounded-full border border-white/40 hover:bg-rose-400 transition-colors"
-                    >
-                      <ExternalLink size={20} />
-                    </motion.button>
-                  </div>
-                </div>
-                <span className="inline-block px-3 py-1 rounded-full bg-rose-100 text-rose-600 text-xs font-bold uppercase mb-3">{item.category}</span>
-                <h3 className="text-2xl font-serif font-bold mb-2 text-stone-900">{item.title}</h3>
-                <p className="text-stone-600 font-light">{item.description}</p>
-              </motion.div>
-            ))}
-          </div>
-
-          <motion.div variants={fadeInUp} className="text-center mt-16">
-            <motion.button
-              whileHover={{ scale: 1.05, backgroundColor: "#f5f5f4" }}
-              whileTap={{ scale: 0.95 }}
-              className="bg-white border-2 border-stone-300 px-8 py-3 rounded-full font-semibold text-stone-700 inline-flex items-center gap-2"
-            >
-              Ver Mais Trabalhos <ArrowRight size={18} />
-            </motion.button>
-          </motion.div>
         </motion.div>
       </section>
 

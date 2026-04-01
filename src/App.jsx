@@ -282,7 +282,7 @@ export default function App() {
               className="relative z-10 rounded-[40px] overflow-hidden shadow-2xl border-[8px] border-white w-full max-w-md aspect-square"
             >
               <img
-                src="/me.jpg"
+                src="/me.jpeg"
                 alt="Priscila - Foto de Perfil"
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-1000"
               />
